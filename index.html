@@ -438,6 +438,29 @@
     </div>
   </footer>
 
+  <!-- ZERO-COOKIE SMART ASSISTANT (HR / EN, WCAG AA) -->
+  <button type="button" id="chatToggle" class="chat-fab" aria-expanded="false" aria-controls="chatWidget">
+    <span class="chat-fab-dot" aria-hidden="true"></span>
+    <span data-i18n="chat_fab">Asistent</span>
+  </button>
+
+  <aside id="chatWidget" class="chat-widget" aria-label="IT Monitoring Lab Assistant" hidden>
+    <div class="chat-header">
+      <div>
+        <strong data-i18n="chat_title">IT Monitoring Lab · Asistent</strong>
+        <small data-i18n="chat_sub">Brzi odgovori · 0 kolačića</small>
+      </div>
+      <button type="button" id="chatClose" class="chat-close" aria-label="Close chat">&times;</button>
+    </div>
+    <div id="chatLog" class="chat-log" role="log" aria-live="polite"></div>
+    <div id="chatChips" class="chat-chips"></div>
+    <form id="chatForm" class="chat-form">
+      <label class="sr-only" for="chatInput" data-i18n="chat_lbl">Postavite pitanje</label>
+      <input id="chatInput" type="text" autocomplete="off" maxlength="240" placeholder="Upišite pitanje...">
+      <button type="submit" class="btn btn-primary btn-sm" data-i18n="chat_send">Pošalji</button>
+    </form>
+  </aside>
+
   <script src="app.js"></script>
 </body>
 </html>

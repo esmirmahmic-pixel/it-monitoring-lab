@@ -137,7 +137,12 @@ const I18N = {
     ft_desc: "Web Engineering, TYPO3 / WordPress & 24/7 Monitoring",
     ft_terms: "Uvjeti korištenja (ToS)",
     ft_dpa: "Obrada podataka (DPA)",
-    ft_privacy: "Politika privatnosti"
+    ft_privacy: "Politika privatnosti",
+    chat_fab: "Asistent",
+    chat_title: "IT Monitoring Lab · Asistent",
+    chat_sub: "Brzi odgovori · 0 kolačića",
+    chat_lbl: "Postavite pitanje",
+    chat_send: "Pošalji"
   },
   en: {
     brand_sub: "Web Engineering & 24/7 Care",
@@ -277,7 +282,12 @@ const I18N = {
     ft_desc: "Web Engineering, TYPO3 / WordPress & 24/7 Monitoring",
     ft_terms: "Terms of Service (ToS)",
     ft_dpa: "Data Processing (DPA)",
-    ft_privacy: "Privacy Policy"
+    ft_privacy: "Privacy Policy",
+    chat_fab: "Assistant",
+    chat_title: "IT Monitoring Lab · Assistant",
+    chat_sub: "Instant answers · 0 cookies",
+    chat_lbl: "Ask a question",
+    chat_send: "Send"
   }
 };
 
@@ -313,3 +323,132 @@ if (form) {
     window.location.href = `mailto:esmirmahmic@gmail.com?subject=${subject}&body=${body}`;
   });
 }
+
+// --- Zero-Cookie Smart Assistant (HR / EN) ---
+let currentLang = "hr";
+const CHAT_CONTENT = {
+  hr: {
+    welcome: "Pozdrav! Kako vam možemo pomoći? Pitajte o WordPress/TYPO3 održavanju, 24/7 monitoringu, EU Compliance (EAA/WCAG + GDPR) PDF izvješćima ili White-Label suradnji za agencije.",
+    placeholder: "Upišite pitanje...",
+    chips: [
+      { label: "EU Compliance PDF", q: "EU Compliance WCAG GDPR PDF" },
+      { label: "Za agencije (White-Label)", q: "White-Label suradnja za agencije" },
+      { label: "WordPress & TYPO3", q: "Radite li WordPress i TYPO3?" },
+      { label: "DPA & EU/CH/NO", q: "Imate li GDPR i švicarski DPA?" }
+    ],
+    replies: {
+      compliance: 'Naš EU Compliance Audit spaja <strong>EAA / WCAG 2.1 AA</strong> (Deque axe-core MPL-2.0), <strong>HTTP sigurnost (A+–F)</strong>, <strong>GDPR Pre-Consent</strong> provjeru i ISO 27001 SHA-256 trag u A4 PDF (EN/DE/HR). Pogledajte uzorak: <a href="samples/EU_Compliance_Audit_Sample_EN.pdf" target="_blank" rel="noopener noreferrer">PDF (EN)</a> · <a href="samples/EU_Compliance_Audit_Sample_DE.pdf" target="_blank" rel="noopener noreferrer">PDF (DE)</a>.',
+      agency: 'Za web agencije u EU, Švicarskoj i Norveškoj nudimo <strong>White-Label 24/7 monitoring, mjesečne SLA + EU Compliance A4 PDF-ove s vašim logom</strong> i remote WordPress/TYPO3 podršku u CET zoni. <a href="#contact">Javite nam se za 15-min demo</a>.',
+      cms: 'Specijalizirani smo za <strong>WordPress</strong> i <strong>TYPO3 13 LTS</strong> — izradu novih višejezičnih stranica, sigurnosna ažuriranja, verifikaciju backupa i 24/7 nadzor bez zastoja.',
+      dpa: 'Primarni serveri su u <strong>EU</strong>, a naš <a href="dpa.html">Ugovor o obradi podataka (DPA)</a> pokriva EU GDPR čl. 28, Norvešku (EEA), <strong>EU SCC 2021/914</strong> i <strong>švicarski nFADP (revDSG)</strong>. Ova stranica ne postavlja nijedan marketinški kolačić.',
+      price: 'Nudimo fiksne mjesečne B2B pakete (održavanje, 24/7 monitoring ili White-Label izvještavanje za agencije) bez skrivenih ugovornih obveza. Pošaljite nam URL ili broj stranica putem <a href="#contact">kontakt forme</a> za točnu ponudu u roku od 24h.',
+      fallback: 'Hvala na pitanju! Za konkretan prijedlog, demo ili besplatnu konzultaciju javite nam se putem <a href="#contact">kontakt forme</a> ili izravno na <a href="mailto:esmirmahmic@gmail.com">esmirmahmic@gmail.com</a> (odgovaramo unutar 24h).'
+    }
+  },
+  en: {
+    welcome: "Hello! How can we help? Ask about WordPress/TYPO3 care, 24/7 monitoring, EU Compliance (EAA/WCAG + GDPR) A4 PDFs, or White-Label agency partnerships.",
+    placeholder: "Type your question...",
+    chips: [
+      { label: "EU Compliance PDF", q: "EU Compliance WCAG GDPR PDF" },
+      { label: "White-Label Agencies", q: "White-Label agency partnership" },
+      { label: "WordPress & TYPO3", q: "Do you support WordPress and TYPO3?" },
+      { label: "DPA (EU / CH / NO)", q: "GDPR and Swiss nFADP DPA?" }
+    ],
+    replies: {
+      compliance: 'Our owner-authorized EU Compliance Audit combines <strong>EAA / WCAG 2.1 AA</strong> (Deque axe-core MPL-2.0), <strong>HTTP Security (A+–F)</strong>, <strong>GDPR Pre-Consent</strong> tracker checks, and ISO 27001 SHA-256 logs into an A4 PDF (EN/DE/HR). View samples: <a href="samples/EU_Compliance_Audit_Sample_EN.pdf" target="_blank" rel="noopener noreferrer">PDF (EN)</a> · <a href="samples/EU_Compliance_Audit_Sample_DE.pdf" target="_blank" rel="noopener noreferrer">PDF (DE)</a>.',
+      agency: 'For agencies across the EU, Switzerland, UK, and Norway, we provide <strong>White-Label 24/7 monitoring, monthly branded SLA + EU Compliance A4 PDFs</strong>, and CET-aligned WordPress/TYPO3 care. <a href="#contact">Request a 15-min intro</a>.',
+      cms: 'We specialize in <strong>WordPress</strong> and <strong>TYPO3 13 LTS</strong> — clean multilingual builds, security patching, verified backups, and 24/7 availability monitoring.',
+      dpa: 'Primary monitoring nodes run on <strong>EU infrastructure</strong>, and our <a href="dpa.html">Data Processing Agreement (DPA)</a> covers EU GDPR Art. 28, EEA (Norway), <strong>EU SCC 2021/914</strong>, and the <strong>Swiss nFADP Addendum</strong>. This site uses zero tracking cookies.',
+      price: 'We offer fixed B2B monthly retainers for direct clients and white-label agency accounts with 14-day cancellation and zero lock-in. Share your site count via our <a href="#contact">contact form</a> for a quote within 24 hours.',
+      fallback: 'Thanks for reaching out! For a tailored quote or 15-minute live walkthrough, use our <a href="#contact">contact form</a> or email <a href="mailto:esmirmahmic@gmail.com">esmirmahmic@gmail.com</a> directly.'
+    }
+  }
+};
+
+function matchChatReply(text, lang) {
+  const q = (text || "").toLowerCase();
+  const r = (CHAT_CONTENT[lang] || CHAT_CONTENT.hr).replies;
+  if (/wcag|eaa|uu|accessib|pristupa|pdf|audit|compliance|iso|27001|gdpr.*pdf/.test(q)) return r.compliance;
+  if (/white.?label|agenc|partner|subcontract|resell|podizvo/.test(q)) return r.agency;
+  if (/dpa|gdpr|nfadp|revdsg|scc|privacy|privatn|cookie|kolač|server|swiss|švic|norw|norv/.test(q)) return r.dpa;
+  if (/wordpress|typo3|cms|izrad|build|redesign|mainten|održav|monitor|uptime|ssl|backup/.test(q)) return r.cms;
+  if (/pric|cijen|cost|paket|retainer|kolik|€|eur|chf|offer|ponud/.test(q)) return r.price;
+  return r.fallback;
+}
+
+(function initChatAssistant() {
+  const toggle = document.getElementById("chatToggle");
+  const widget = document.getElementById("chatWidget");
+  const closeBtn = document.getElementById("chatClose");
+  const log = document.getElementById("chatLog");
+  const chipsEl = document.getElementById("chatChips");
+  const chatForm = document.getElementById("chatForm");
+  const chatInput = document.getElementById("chatInput");
+  if (!toggle || !widget || !log || !chipsEl || !chatForm || !chatInput) return;
+
+  let greeted = false;
+  function appendMsg(htmlOrText, who) {
+    const div = document.createElement("div");
+    div.className = "chat-msg " + who;
+    if (who === "bot") div.innerHTML = htmlOrText;
+    else div.textContent = htmlOrText;
+    log.appendChild(div);
+    log.scrollTop = log.scrollHeight;
+  }
+
+  function renderChips() {
+    const cfg = CHAT_CONTENT[currentLang] || CHAT_CONTENT.hr;
+    chatInput.placeholder = cfg.placeholder;
+    chipsEl.innerHTML = "";
+    cfg.chips.forEach((c) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "chat-chip";
+      b.textContent = c.label;
+      b.addEventListener("click", () => handleQuestion(c.q, c.label));
+      chipsEl.appendChild(b);
+    });
+  }
+
+  function handleQuestion(qText, displayLabel) {
+    appendMsg(displayLabel || qText, "user");
+    appendMsg(matchChatReply(qText, currentLang), "bot");
+  }
+
+  function openChat() {
+    widget.hidden = false;
+    toggle.setAttribute("aria-expanded", "true");
+    if (!greeted) {
+      appendMsg((CHAT_CONTENT[currentLang] || CHAT_CONTENT.hr).welcome, "bot");
+      greeted = true;
+    }
+    renderChips();
+    chatInput.focus();
+  }
+
+  function closeChat() {
+    widget.hidden = true;
+    toggle.setAttribute("aria-expanded", "false");
+  }
+
+  toggle.addEventListener("click", () => (widget.hidden ? openChat() : closeChat()));
+  if (closeBtn) closeBtn.addEventListener("click", closeChat);
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !widget.hidden) closeChat(); });
+
+  chatForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const val = chatInput.value.trim();
+    if (!val) return;
+    chatInput.value = "";
+    handleQuestion(val);
+  });
+
+  // Keep assistant language in sync with header HR/EN switch
+  document.querySelectorAll(".lang-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      currentLang = btn.getAttribute("data-lang") === "en" ? "en" : "hr";
+      renderChips();
+    });
+  });
+  renderChips();
+})();
