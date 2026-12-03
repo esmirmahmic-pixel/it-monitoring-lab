@@ -140,8 +140,9 @@ export default {
     }
     contents.push({ role: "user", parts: [{ text: message }] });
 
-    const model = (env.GEMINI_MODEL || "gemini-2.5-flash").trim();
-    const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(env.GEMINI_API_KEY)}`;
+    const model = (env.GEMINI_MODEL || "gemini-3.5-flash-lite").trim();
+    const apiKey = String(env.GEMINI_API_KEY).trim();
+    const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
 
     try {
       const upstream = await fetch(apiUrl, {
