@@ -326,7 +326,7 @@ if (form) {
 
 // --- Zero-Cookie Smart Assistant (HR / EN + Optional Live Gemini AI Cloudflare Worker) ---
 // Paste your deployed Cloudflare Worker URL here (e.g. "https://itlab-chat.<subdomain>.workers.dev")
-const AI_CHAT_ENDPOINT = "";
+const AI_CHAT_ENDPOINT = "https://itlab-chat.esmirmahmic.workers.dev";
 let currentLang = "hr";
 const CHAT_CONTENT = {
   hr: {
