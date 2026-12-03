@@ -342,6 +342,8 @@ const CHAT_CONTENT = {
       cms: 'Specijalizirani smo za <strong>WordPress</strong> i <strong>TYPO3 13 LTS</strong> — izradu novih višejezičnih stranica, sigurnosna ažuriranja, verifikaciju backupa i 24/7 nadzor bez zastoja.',
       dpa: 'Primarni serveri su u <strong>EU</strong>, a naš <a href="dpa.html">Ugovor o obradi podataka (DPA)</a> pokriva EU GDPR čl. 28, Norvešku (EEA), <strong>EU SCC 2021/914</strong> i <strong>švicarski nFADP (revDSG)</strong>. Ova stranica ne postavlja nijedan marketinški kolačić.',
       price: 'Nudimo fiksne mjesečne B2B pakete (održavanje, 24/7 monitoring ili White-Label izvještavanje za agencije) bez skrivenih ugovornih obveza. Pošaljite nam URL ili broj stranica putem <a href="#contact">kontakt forme</a> za točnu ponudu u roku od 24h.',
+      founder: 'Osnivač i glavni tehnički inženjer <strong>IT Monitoring Lab-a</strong> je <strong>Esmir Mahmić</strong> (neovisni IT konzultant, Bosanska Krupa, BiH · CET vremenska zona). Radite izravno s inženjerom koji održava vaš sustav — bez posrednika i sporih call centara. Kontakt: <a href="mailto:esmirmahmic@gmail.com">esmirmahmic@gmail.com</a>.',
+      location: 'Radimo 100% na daljinu u <strong>CET vremenskoj zoni</strong> (isto radno vrijeme kao Zagreb, Oslo, Zürich, Ženeva i Berlin), dok se primarni monitoring serveri nalaze u <strong>Europskoj uniji</strong>.',
       fallback: 'Hvala na pitanju! Za konkretan prijedlog, demo ili besplatnu konzultaciju javite nam se putem <a href="#contact">kontakt forme</a> ili izravno na <a href="mailto:esmirmahmic@gmail.com">esmirmahmic@gmail.com</a> (odgovaramo unutar 24h).'
     }
   },
@@ -360,6 +362,8 @@ const CHAT_CONTENT = {
       cms: 'We specialize in <strong>WordPress</strong> and <strong>TYPO3 13 LTS</strong> — clean multilingual builds, security patching, verified backups, and 24/7 availability monitoring.',
       dpa: 'Primary monitoring nodes run on <strong>EU infrastructure</strong>, and our <a href="dpa.html">Data Processing Agreement (DPA)</a> covers EU GDPR Art. 28, EEA (Norway), <strong>EU SCC 2021/914</strong>, and the <strong>Swiss nFADP Addendum</strong>. This site uses zero tracking cookies.',
       price: 'We offer fixed B2B monthly retainers for direct clients and white-label agency accounts with 14-day cancellation and zero lock-in. Share your site count via our <a href="#contact">contact form</a> for a quote within 24 hours.',
+      founder: '<strong>IT Monitoring Lab</strong> is founded and led by <strong>Esmir Mahmić</strong> (Independent IT Consultant, CET timezone). You work directly with the engineer responsible for your websites and monitoring — no middlemen. Direct email: <a href="mailto:esmirmahmic@gmail.com">esmirmahmic@gmail.com</a>.',
+      location: 'We operate 100% remotely in the <strong>CET timezone</strong> (aligned with Oslo, Zurich, Geneva, Berlin, and Zagreb), with primary monitoring servers hosted inside the <strong>European Union</strong>.',
       fallback: 'Thanks for reaching out! For a tailored quote or 15-minute live walkthrough, use our <a href="#contact">contact form</a> or email <a href="mailto:esmirmahmic@gmail.com">esmirmahmic@gmail.com</a> directly.'
     }
   }
@@ -368,6 +372,8 @@ const CHAT_CONTENT = {
 function matchChatReply(text, lang) {
   const q = (text || "").toLowerCase();
   const r = (CHAT_CONTENT[lang] || CHAT_CONTENT.hr).replies;
+  if (/glavn|vlasnik|osniva|direktor|founder|owner|ceo|who.*behind|who.*runs|tko.*vodi|ko.*vodi|tko.*je|ko.*je|o vama|about you|esmir/.test(q)) return r.founder;
+  if (/gdje|odakle|lokacij|where.*based|location|timezone|vremenska|zemlj|dr[žz]av/.test(q)) return r.location;
   if (/wcag|eaa|uu|accessib|pristupa|pdf|audit|compliance|iso|27001|gdpr.*pdf/.test(q)) return r.compliance;
   if (/white.?label|agenc|partner|subcontract|resell|podizvo/.test(q)) return r.agency;
   if (/dpa|gdpr|nfadp|revdsg|scc|privacy|privatn|cookie|kolač|server|swiss|švic|norw|norv/.test(q)) return r.dpa;
