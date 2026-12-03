@@ -142,23 +142,31 @@ export default {
 
     const model = (env.GEMINI_MODEL || "gemini-3.5-flash-lite").trim();
     const apiKey = String(env.GEMINI_API_KEY).trim();
-    const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
+    const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
 
     try {
       const upstream = await fetch(apiUrl, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: {
+          "Content-Type": "application/json",
+          "x-goog-api-key": apiKey,
+        },
         body: JSON.stringify({
           systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
           contents,
           generationConfig: {
             temperature: 0.3,
-            maxOutputTokens: 320,
+            maxOutputTokens: 600,
           },
         }),
       });
       if (!upstream.ok) {
-        return new Response(JSON.stringify({ error: "Upstream AI error", status: upstream.status }), {
+        let detail = "";
+        try {
+          const errJson = await upstream.json();
+          detail = String(errJson?.error?.message || "").slice(0, 200);
+        } catch {}
+        return new Response(JSON.stringify({ error: "Upstream AI error", status: upstream.status, detail }), {
           status: 502,
           headers: { ...headers, "Content-Type": "application/json" },
         });
