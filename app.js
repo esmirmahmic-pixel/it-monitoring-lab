@@ -372,7 +372,7 @@ const CHAT_CONTENT = {
 function matchChatReply(text, lang) {
   const q = (text || "").toLowerCase();
   const r = (CHAT_CONTENT[lang] || CHAT_CONTENT.hr).replies;
-  if (/glavn|vlasnik|osniva|direktor|founder|owner|ceo|who.*behind|who.*runs|tko.*vodi|ko.*vodi|tko.*je|ko.*je|o vama|about you|esmir/.test(q)) return r.founder;
+  if (/glavn|vlasnik|osniva|direktor|[sš]ef|gazda|boss|founder|owner|ceo|who.*behind|who.*runs|tko.*vodi|ko.*vodi|tko.*je|ko.*je|o vama|about you|esmir|tim|team/.test(q)) return r.founder;
   if (/gdje|odakle|lokacij|where.*based|location|timezone|vremenska|zemlj|dr[žz]av/.test(q)) return r.location;
   if (/wcag|eaa|uu|accessib|pristupa|pdf|audit|compliance|iso|27001|gdpr.*pdf/.test(q)) return r.compliance;
   if (/white.?label|agenc|partner|subcontract|resell|podizvo/.test(q)) return r.agency;
