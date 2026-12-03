@@ -324,7 +324,9 @@ if (form) {
   });
 }
 
-// --- Zero-Cookie Smart Assistant (HR / EN) ---
+// --- Zero-Cookie Smart Assistant (HR / EN + Optional Live Gemini AI Cloudflare Worker) ---
+// Paste your deployed Cloudflare Worker URL here (e.g. "https://itlab-chat.<subdomain>.workers.dev")
+const AI_CHAT_ENDPOINT = "";
 let currentLang = "hr";
 const CHAT_CONTENT = {
   hr: {
@@ -393,13 +395,15 @@ function matchChatReply(text, lang) {
   if (!toggle || !widget || !log || !chipsEl || !chatForm || !chatInput) return;
 
   let greeted = false;
-  function appendMsg(htmlOrText, who) {
+  const chatHistory = [];
+  function appendMsg(htmlOrText, who, isPlainText) {
     const div = document.createElement("div");
     div.className = "chat-msg " + who;
-    if (who === "bot") div.innerHTML = htmlOrText;
+    if (who === "bot" && !isPlainText) div.innerHTML = htmlOrText;
     else div.textContent = htmlOrText;
     log.appendChild(div);
     log.scrollTop = log.scrollHeight;
+    return div;
   }
 
   function renderChips() {
@@ -416,9 +420,31 @@ function matchChatReply(text, lang) {
     });
   }
 
-  function handleQuestion(qText, displayLabel) {
-    appendMsg(displayLabel || qText, "user");
-    appendMsg(matchChatReply(qText, currentLang), "bot");
+  async function handleQuestion(qText, displayLabel) {
+    appendMsg(displayLabel || qText, "user", true);
+    if (AI_CHAT_ENDPOINT) {
+      const thinking = appendMsg(currentLang === "en" ? "Thinking..." : "Razmišljam...", "bot", true);
+      try {
+        const res = await fetch(AI_CHAT_ENDPOINT, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ message: qText, history: chatHistory.slice(-6) })
+        });
+        if (res.ok) {
+          const data = await res.json();
+          if (data && data.reply) {
+            thinking.textContent = data.reply;
+            chatHistory.push({ role: "user", text: qText }, { role: "model", text: data.reply });
+            log.scrollTop = log.scrollHeight;
+            return;
+          }
+        }
+      } catch {
+        // Graceful fallback to instant local knowledge base
+      }
+      thinking.remove();
+    }
+    appendMsg(matchChatReply(qText, currentLang), "bot", false);
   }
 
   function openChat() {
