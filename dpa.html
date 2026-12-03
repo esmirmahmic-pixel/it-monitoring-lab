@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data Processing Agreement (DPA) — IT Monitoring Lab</title>
+  <meta name="description" content="Data Processing Agreement (EU GDPR Art. 28, EEA/Norway, Swiss nFADP & BiH Law) for IT Monitoring Lab.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="26" height="26" fill="none">
+            <rect width="28" height="28" rx="7" fill="#0f172a"/>
+            <path d="M6 15.5h4.2l2.3-6 3.1 10.2 2.4-6.2H22" stroke="#34d399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>IT Monitoring Lab</strong>
+          <small>Legal · Data Processing Agreement</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Legal navigation">
+        <a href="index.html">Home</a>
+        <a href="terms.html">Terms (ToS)</a>
+        <a href="dpa.html" aria-current="page">DPA (GDPR / nFADP)</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container legal-doc">
+      <span class="eyebrow">Version 1.0 · EU GDPR Art. 28 · EEA (NO) · Swiss nFADP · BiH ZZLP</span>
+      <h1>Data Processing Agreement (DPA) / Ugovor o obradi podataka</h1>
+      <p class="legal-lead">
+        This Data Processing Agreement ("DPA") forms an integral part of the <a href="terms.html">Terms of Service</a>
+        between the Client ("Controller") and <strong>IT Monitoring Lab</strong> (Esmir Mahmić, Independent IT Consultant,
+        Bosnia and Herzegovina, "Processor") wherever Processor accesses or processes Personal Data on behalf of the
+        Controller in the course of website maintenance, 24/7 monitoring, or compliance reporting.
+      </p>
+
+      <h2>1. Subject Matter, Nature &amp; Categories of Data</h2>
+      <ul>
+        <li><strong>Purpose:</strong> Technical website maintenance (WordPress / TYPO3), 24/7 availability &amp; SSL monitoring, client-approved support ticketing, and EU technical compliance auditing.</li>
+        <li><strong>Data Categories:</strong> Business contact details of Client administrators (name, work email), technical server/HTTP logs, approval timestamps, and — only where CMS/hosting access is explicitly granted by the Controller — website database backups.</li>
+        <li><strong>Data Minimization:</strong> Monitoring probes inspect public HTTP responses and TLS certificates only; they do not harvest end-user personal data.</li>
+      </ul>
+
+      <h2>2. EU Server Residency &amp; International Transfers (SCC + Swiss Addendum)</h2>
+      <p>
+        Primary monitoring and reporting nodes operate on <strong>European Union infrastructure</strong>. Because
+        remote technical administration is performed from Bosnia and Herzegovina (outside the EU/EEA and Switzerland),
+        any restricted cross-border access or transfer is governed by the
+        <strong>EU Standard Contractual Clauses (Commission Implementing Decision (EU) 2021/914, Module Two: Controller-to-Processor)</strong>,
+        which are incorporated by reference, together with the <strong>Swiss nFADP / revDSG Addendum</strong>
+        (recognizing the Swiss Federal Data Protection and Information Commissioner — FDPIC — as competent authority
+        where Swiss data protection law applies).
+      </p>
+
+      <h2>3. Technical &amp; Organizational Security Measures (TOMs)</h2>
+      <ul>
+        <li><strong>Strict Per-Client Isolation:</strong> Separate client status links (SHA-256 hashed revocable tokens) and strictly scoped monthly reports.</li>
+        <li><strong>Access Control &amp; Encryption:</strong> HTTPS/TLS in transit, operator authentication, CSRF &amp; rate-limiting protections, and principle of least privilege.</li>
+        <li><strong>Approval &amp; Audit Trail:</strong> No planned change without documented client approval; immutable SHA-256 compliance audit logs aligned with ISO/IEC 27001 operational controls.</li>
+        <li><strong>Breach Notification:</strong> Processor shall notify Controller without undue delay (and within 48 hours of confirmation) upon becoming aware of a Personal Data breach affecting Controller data.</li>
+      </ul>
+
+      <h2>4. Authorized Sub-Processors</h2>
+      <p>Controller grants general authorization to engage the following infrastructure sub-processors (only as applicable to the active service):</p>
+      <table class="legal-table">
+        <thead>
+          <tr><th>Sub-Processor</th><th>Purpose</th><th>Location / Safeguard</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Wispbyte / Hetzner Cloud</strong></td><td>EU monitoring &amp; reporting server hosting</td><td>European Union (RO / DE / FI)</td></tr>
+          <tr><td><strong>Cloudflare, Inc.</strong></td><td>Encrypted HTTPS tunnel &amp; edge routing (where enabled)</td><td>Global / EU DPF &amp; SCC</td></tr>
+          <tr><td><strong>GitHub (Microsoft)</strong></td><td>Static public website hosting &amp; private code storage</td><td>USA / EU DPF &amp; SCC</td></tr>
+          <tr><td><strong>Google LLC (Gmail / SMTP)</strong></td><td>Business communication &amp; optional report delivery</td><td>EU / USA (DPF &amp; SCC)</td></tr>
+          <tr><td><strong>Paddle / Lemon Squeezy</strong></td><td>Merchant of Record billing (only when card subscriptions are enabled)</td><td>UK / EU / USA (SCC)</td></tr>
+        </tbody>
+      </table>
+
+      <h2>5. Deletion &amp; Return of Data</h2>
+      <p>
+        Upon termination of services, Processor will return or permanently delete all Controller-specific backups,
+        credentials, and personal data within 30 days, unless retention is required by applicable statutory law.
+        A signed PDF counterpart of this DPA is available on request at <a href="mailto:esmirmahmic@gmail.com">esmirmahmic@gmail.com</a>.
+      </p>
+
+      <div class="legal-note">
+        <strong>Sažetak na hrvatskom (HR):</strong> Ovaj Ugovor o obradi podataka (DPA) usklađen je s EU GDPR čl. 28,
+        norveškim EEA propisima, švicarskim zakonom nFADP (revDSG) i Zakonom o zaštiti osobnih podataka BiH. Primarni
+        monitoring serveri nalaze se u EU, a udaljena administracija iz BiH pokrivena je EU Standardnim ugovornim
+        klauzulama (SCC 2021/914) i švicarskim dodatkom. Potpisani PDF primjerak dostupan je na upit.
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>IT Monitoring Lab</strong> · Web Engineering, 24/7 Monitoring &amp; EU Compliance</div>
+      <div class="footer-links">
+        <a href="terms.html">Terms (ToS)</a>
+        <a href="dpa.html">DPA</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="index.html">← Back to Site</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

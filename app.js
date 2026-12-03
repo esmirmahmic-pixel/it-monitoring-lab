@@ -134,7 +134,10 @@ const I18N = {
     f_msg: "Kratak opis projekta *",
     f_submit: "Pošalji upit putem emaila",
     f_note: "Otvara vaš email klijent s pripremljenom porukom (ili pišite direktno na esmirmahmic@gmail.com).",
-    ft_desc: "Web Engineering, TYPO3 / WordPress & 24/7 Monitoring"
+    ft_desc: "Web Engineering, TYPO3 / WordPress & 24/7 Monitoring",
+    ft_terms: "Uvjeti korištenja (ToS)",
+    ft_dpa: "Obrada podataka (DPA)",
+    ft_privacy: "Politika privatnosti"
   },
   en: {
     brand_sub: "Web Engineering & 24/7 Care",
@@ -271,7 +274,10 @@ const I18N = {
     f_msg: "Short project description *",
     f_submit: "Send inquiry via email",
     f_note: "Opens your email client with a pre-filled inquiry (or email esmirmahmic@gmail.com directly).",
-    ft_desc: "Web Engineering, TYPO3 / WordPress & 24/7 Monitoring"
+    ft_desc: "Web Engineering, TYPO3 / WordPress & 24/7 Monitoring",
+    ft_terms: "Terms of Service (ToS)",
+    ft_dpa: "Data Processing (DPA)",
+    ft_privacy: "Privacy Policy"
   }
 };
 
