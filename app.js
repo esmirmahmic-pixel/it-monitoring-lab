@@ -484,3 +484,152 @@ function matchChatReply(text, lang) {
   });
   renderChips();
 })();
+
+// --- QR Audit Authenticity Verification Card (?audit=ITLAB-...&sha256=...#compliance) ---
+(function initAuditQrVerification() {
+  const box = document.getElementById("auditVerifyBox");
+  if (!box) return;
+  const params = new URLSearchParams(window.location.search);
+  const rawAudit = (params.get("audit") || "").trim();
+  const rawSha = (params.get("sha256") || "").trim().toLowerCase();
+  if (!rawAudit && !rawSha) return;
+
+  const validId = /^ITLAB-\d{8}-[A-F0-9]{8}$/i.test(rawAudit);
+  const validSha = /^[a-f0-9]{16,64}$/.test(rawSha);
+  let lang = document.documentElement.lang === "en" ? "en" : "hr";
+  let matchedRecord = null;
+
+  function renderVerifyBox() {
+    box.hidden = false;
+    box.textContent = "";
+    box.classList.remove("is-verified", "is-private", "is-invalid");
+
+    const head = document.createElement("div");
+    head.className = "av-head";
+    const title = document.createElement("strong");
+    const badge = document.createElement("span");
+    badge.className = "av-badge";
+    const meta = document.createElement("div");
+    meta.className = "av-meta";
+    const note = document.createElement("p");
+    note.className = "av-note";
+
+    function addMeta(label, value, asCode) {
+      const span = document.createElement("span");
+      const b = document.createElement("strong");
+      b.textContent = label + ": ";
+      span.appendChild(b);
+      if (asCode) {
+        const code = document.createElement("code");
+        code.className = "av-code";
+        code.textContent = value;
+        span.appendChild(code);
+      } else {
+        span.appendChild(document.createTextNode(value));
+      }
+      meta.appendChild(span);
+    }
+
+    if (matchedRecord) {
+      box.classList.add("is-verified");
+      title.textContent =
+        lang === "en"
+          ? "Report Authenticity Confirmed (Published Audit Registry)"
+          : "Autentičnost izvještaja potvrđena (Javni registar uzoraka)";
+      badge.textContent = lang === "en" ? "VERIFIED" : "VERIFICIRANO";
+      addMeta("Audit ID", matchedRecord.audit_id, true);
+      addMeta("SHA-256", matchedRecord.sha256_short, true);
+      addMeta(lang === "en" ? "Target" : "Stranica", matchedRecord.target_url, false);
+      addMeta(
+        lang === "en" ? "Score" : "Ocjena",
+        `${matchedRecord.overall_score}/100 (${matchedRecord.overall_grade})`,
+        false
+      );
+      addMeta(
+        lang === "en" ? "Next Review" : "Naredna kontrola",
+        matchedRecord.next_review_date,
+        false
+      );
+      note.textContent =
+        lang === "en"
+          ? "This Audit ID and SHA-256 fingerprint match the published IT Monitoring Lab compliance report."
+          : "Ovaj Audit ID i SHA-256 otisak odgovaraju objavljenom IT Monitoring Lab compliance izvještaju.";
+    } else if (validId && validSha) {
+      box.classList.add("is-private");
+      title.textContent =
+        lang === "en"
+          ? "Private Client Audit Reference"
+          : "Referenca privatnog klijentskog izvještaja";
+      badge.textContent = lang === "en" ? "PRIVATE REGISTRY" : "PRIVATNI REGISTAR";
+      addMeta("Audit ID", rawAudit.toUpperCase(), true);
+      addMeta("SHA-256", rawSha, true);
+      note.textContent =
+        lang === "en"
+          ? "Client audit records are kept confidential in our internal ISO 27001 evidence ledger and are not publicly listed. To confirm authenticity for an auditor, email esmirmahmic@gmail.com with this Audit ID."
+          : "Klijentski izvještaji čuvaju se povjerljivo u našem internom ISO 27001 registru i nisu javno izlistani. Za revizorsku potvrdu autentičnosti pošaljite ovaj Audit ID na esmirmahmic@gmail.com.";
+      const linkWrap = document.createElement("div");
+      linkWrap.style.marginTop = "10px";
+      const mailLink = document.createElement("a");
+      mailLink.className = "btn btn-outline";
+      mailLink.href =
+        "mailto:esmirmahmic@gmail.com?subject=" +
+        encodeURIComponent("Verify Audit Report " + rawAudit.toUpperCase()) +
+        "&body=" +
+        encodeURIComponent(
+          "Please confirm authenticity for Audit ID: " +
+            rawAudit.toUpperCase() +
+            "\nSHA-256: " +
+            rawSha
+        );
+      mailLink.textContent =
+        lang === "en" ? "Request Registry Confirmation" : "Zatraži potvrdu iz registra";
+      linkWrap.appendChild(mailLink);
+      head.appendChild(title);
+      head.appendChild(badge);
+      box.appendChild(head);
+      box.appendChild(meta);
+      box.appendChild(note);
+      box.appendChild(linkWrap);
+      return;
+    } else {
+      box.classList.add("is-invalid");
+      title.textContent =
+        lang === "en"
+          ? "Invalid Audit Verification Parameters"
+          : "Neispravan format verifikacijskog koda";
+      badge.textContent = lang === "en" ? "UNVERIFIED" : "NEPOTVRĐENO";
+      note.textContent =
+        lang === "en"
+          ? "The scanned Audit ID or SHA-256 fingerprint does not match the IT Monitoring Lab report format."
+          : "Skenirani Audit ID ili SHA-256 otisak ne odgovara formatu IT Monitoring Lab izvještaja.";
+    }
+
+    head.appendChild(title);
+    head.appendChild(badge);
+    box.appendChild(head);
+    if (meta.childNodes.length) box.appendChild(meta);
+    box.appendChild(note);
+  }
+
+  fetch("samples/published_audits.json", { cache: "no-store" })
+    .then((r) => (r.ok ? r.json() : null))
+    .then((data) => {
+      if (data && Array.isArray(data.audits) && validId && validSha) {
+        matchedRecord =
+          data.audits.find(
+            (a) =>
+              String(a.audit_id || "").toUpperCase() === rawAudit.toUpperCase() &&
+              String(a.sha256_short || "").toLowerCase() === rawSha.slice(0, 16)
+          ) || null;
+      }
+      renderVerifyBox();
+    })
+    .catch(() => renderVerifyBox());
+
+  document.querySelectorAll(".lang-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      lang = btn.getAttribute("data-lang") === "en" ? "en" : "hr";
+      renderVerifyBox();
+    });
+  });
+})();
