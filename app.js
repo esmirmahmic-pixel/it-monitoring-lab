@@ -3,7 +3,7 @@ const I18N = {
     brand_sub: "Web Engineering & 24/7 Care",
     nav_services: "Usluge",
     nav_platform: "Sustav uživo",
-    nav_compliance: "EU Compliance",
+    nav_compliance: "Tehnički Pre-Check",
     nav_packages: "Paketi",
     nav_process: "Kako radimo",
     nav_contact: "Kontakt",
@@ -61,27 +61,27 @@ const I18N = {
     sl_2: "Provjera integriteta backupa",
     sl_3: "Evidencija odobrenja (Audit trag)",
     sheet_disc: "* Primjer strukture izvještaja — stvarni podaci se generišu iz zabilježenih provjera za svakog klijenta pojedinačno.",
-    cmp_eyebrow: "Novo · Za EU firme i agencije",
-    cmp_title: "EU Compliance Audit: EAA / WCAG 2.1 AA, Sigurnost & GDPR",
-    cmp_p: "Automatski tehnički pregled web stranica (isključivo uz odobrenje vlasnika) koji spaja pristupačnost, HTTP sigurnosne hedere, GDPR provjeru prije pristanka i ISO 27001 evidenciju u jasan A4 PDF izvještaj na EN, DE ili HR.",
-    cmp1_t: "EAA / WCAG 2.1 AA (Deque axe-core MPL-2.0)",
-    cmp1_p: "Stvarni DOM test pristupačnosti koji razdvaja potvrđene prekršaje od stavki za ručnu provjeru — bez lažnih overlay widgeta.",
-    cmp2_t: "HTTP sigurnost (A+ do F) & GDPR Pre-Consent",
-    cmp2_p: "Provjera HSTS/CSP/TLS hedera i trećih trackera učitanih prije klika na kolačiće, uz izuzimanje esencijalnih CMS/CMP kolačića.",
-    cmp3_t: "White-Label za agencije & ISO 27001 trag",
-    cmp3_p: "Izvještaj sa logom agencije, P1–P3 planom popravki, ograničenjima testa i SHA-256 revizijskim tragom izvršenih provjera.",
+    cmp_eyebrow: "Novo · Tehnička dijagnostika & popravke",
+    cmp_title: "Tehnički Pre-Check & Popravke: WCAG 2.1 AA, Sigurnost & Privatnost",
+    cmp_p: "Automatizirani tehnički pre-check web stranica (isključivo uz odobrenje vlasnika) koji spaja provjeru pristupačnosti, HTTP sigurnosnih hedera, pre-consent skripti i SHA-256 tehničke evidencije u jasan A4 PDF izvještaj sa konkretnim popravkama (EN, DE ili HR).",
+    cmp1_t: "WCAG 2.1 AA Tehnički Pre-Check (Deque axe-core MPL-2.0)",
+    cmp1_p: "Stvarni DOM tehnički test pristupačnosti i konkretne HTML/CSS/ARIA popravke — bez lažnih overlay widgeta i bez tvrdnji o formalnoj certifikaciji.",
+    cmp2_t: "HTTP sigurnost (A+ do F) & Pre-Consent provjera",
+    cmp2_p: "Tehnička provjera HSTS/CSP/TLS hedera i trećih trackera učitanih prije klika na kolačiće, uz izuzimanje esencijalnih CMS/CMP kolačića.",
+    cmp3_t: "White-Label za agencije & SHA-256 trag",
+    cmp3_p: "Izvještaj sa logom agencije, P1–P3 planom konkretnih popravki, ograničenjima testa i SHA-256 evidencijom izvršenih provjera.",
     cmp_btn_en: "Uzorak PDF izvještaja (EN)",
     cmp_btn_de: "Uzorak PDF (DE)",
-    cmp_card_brand: "EU Compliance Audit",
+    cmp_card_brand: "Tehnički Pre-Check",
     cmp_card_sub: "White-Label A4 PDF · EN / DE / HR",
     ck_1: "WCAG 2.1 AA",
     ck_2: "Security",
     ck_3: "Pre-Consent",
-    ck_4: "Audit trag",
-    cl_1: "Prioritizirane preporuke (P1 / P2 / P3)",
+    ck_4: "Tehnički trag",
+    cl_1: "Prioritizirani plan konkretnih popravki (P1 / P2 / P3)",
     cl_2: "Jasno navedena ograničenja automatiziranog testa",
-    cl_3: "ISO/IEC 27001 operativna evidencija rizika",
-    cmp_disc: "* Automatizirani tehnički pregled podržava otklanjanje grešaka i izvještavanje; ne zamjenjuje formalnu pravnu ili ručnu certifikaciju.",
+    cl_3: "SHA-256 evidencija provjera i tehnički registar rizika",
+    cmp_disc: "* Isključivo tehnički pre-check i konkretne popravke — ne predstavlja formalnu WCAG, ADA, EAA, GDPR niti ISO certifikaciju ni pravni savjet.",
     pkg_eyebrow: "Modeli saradnje",
     pkg_title: "Jasni paketi prilagođeni vašem projektu",
     pkg_sub: "Odaberite jednokratnu izradu, mjesečno održavanje postojećeg sajta ili kompletan paket.",
@@ -130,7 +130,7 @@ const I18N = {
     opt_1: "Izrada nove web stranice",
     opt_2: "Izrada + 24/7 održavanje (Komplet)",
     opt_3: "Održavanje postojećeg WordPress / TYPO3 sajta",
-    opt_4: "EU Compliance Audit (EAA/WCAG + Security + GDPR)",
+    opt_4: "Tehnički Pre-Check & Popravke (WCAG + Security + Pre-Consent)",
     f_msg: "Kratak opis projekta *",
     f_submit: "Pošalji upit putem emaila",
     f_note: "Otvara vaš email klijent s pripremljenom porukom (ili pišite direktno na esmirmahmic@gmail.com).",
@@ -148,7 +148,7 @@ const I18N = {
     brand_sub: "Web Engineering & 24/7 Care",
     nav_services: "Services",
     nav_platform: "Live System",
-    nav_compliance: "EU Compliance",
+    nav_compliance: "Technical Pre-Check",
     nav_packages: "Packages",
     nav_process: "Process",
     nav_contact: "Contact",
@@ -206,27 +206,27 @@ const I18N = {
     sl_2: "Backup & restore integrity check",
     sl_3: "Client approval audit trail",
     sheet_disc: "* Report structure preview — real figures are generated exclusively from recorded checks for each client.",
-    cmp_eyebrow: "New · For EU Organizations & Agencies",
-    cmp_title: "EU Compliance Audit: EAA / WCAG 2.1 AA, Security & GDPR",
-    cmp_p: "Owner-authorized automated technical audits combining accessibility, HTTP security headers, pre-consent GDPR tracker checks, and ISO 27001 operational evidence in a branded A4 PDF (EN, DE, or HR).",
-    cmp1_t: "EAA / WCAG 2.1 AA (Deque axe-core MPL-2.0)",
-    cmp1_p: "Real DOM accessibility evaluation separating confirmed violations from manual-review items — no fake overlay widgets.",
-    cmp2_t: "HTTP Security (A+ to F) & GDPR Pre-Consent",
-    cmp2_p: "Audits HSTS/CSP/TLS headers and third-party trackers loaded before consent, while excluding essential CMS/CMP cookies.",
-    cmp3_t: "White-Label for Agencies & ISO 27001 Trail",
-    cmp3_p: "Agency-branded PDFs with P1–P3 remediation steps, explicit test limitations, and SHA-256 operational audit records.",
+    cmp_eyebrow: "New · Technical Diagnostics & Remediation",
+    cmp_title: "Technical Pre-Check & Fixes: WCAG 2.1 AA, Security & Privacy",
+    cmp_p: "Owner-authorized automated technical pre-checks combining WCAG 2.1 AA accessibility checks, HTTP security headers, pre-consent script diagnostics, and SHA-256 tamper-evident logs in a clear A4 PDF with concrete remediation steps (EN, DE, or HR).",
+    cmp1_t: "WCAG 2.1 AA Technical Pre-Check (Deque axe-core MPL-2.0)",
+    cmp1_p: "Real DOM technical accessibility check and concrete HTML/CSS/ARIA fixes — no fake overlay widgets and no claims of formal certification.",
+    cmp2_t: "HTTP Security (A+ to F) & Pre-Consent Check",
+    cmp2_p: "Technical inspection of HSTS/CSP/TLS headers and third-party trackers loaded before consent, while excluding essential CMS/CMP cookies.",
+    cmp3_t: "White-Label for Agencies & SHA-256 Log",
+    cmp3_p: "Agency-branded PDFs with P1–P3 concrete remediation steps, explicit test limitations, and SHA-256 operational check records.",
     cmp_btn_en: "View Sample PDF (EN)",
     cmp_btn_de: "Sample PDF (DE)",
-    cmp_card_brand: "EU Compliance Audit",
+    cmp_card_brand: "Technical Pre-Check",
     cmp_card_sub: "White-Label A4 PDF · EN / DE / HR",
     ck_1: "WCAG 2.1 AA",
     ck_2: "Security",
     ck_3: "Pre-Consent",
-    ck_4: "Audit Trail",
-    cl_1: "Prioritized remediation roadmap (P1 / P2 / P3)",
+    ck_4: "Check Log",
+    cl_1: "Prioritized concrete remediation roadmap (P1 / P2 / P3)",
     cl_2: "Explicit automated test scope & limitations",
-    cl_3: "ISO/IEC 27001 operational risk register",
-    cmp_disc: "* Automated technical inspection supports remediation and reporting; it does not replace formal legal or manual certification.",
+    cl_3: "SHA-256 verification log & technical risk register",
+    cmp_disc: "* Technical pre-check and concrete remediation only — does not constitute formal WCAG, ADA, EAA, GDPR, or ISO certification or legal advice.",
     pkg_eyebrow: "Engagement Models",
     pkg_title: "Clear packages tailored to your project",
     pkg_sub: "Choose a one-time website build, ongoing maintenance for your existing site, or the complete bundle.",
@@ -275,7 +275,7 @@ const I18N = {
     opt_1: "Build a new website",
     opt_2: "Website build + 24/7 Care (Complete)",
     opt_3: "Maintenance for existing WordPress / TYPO3 site",
-    opt_4: "EU Compliance Audit (EAA/WCAG + Security + GDPR)",
+    opt_4: "Technical Pre-Check & Fixes (WCAG + Security + Pre-Consent)",
     f_msg: "Short project description *",
     f_submit: "Send inquiry via email",
     f_note: "Opens your email client with a pre-filled inquiry (or email esmirmahmic@gmail.com directly).",
@@ -330,17 +330,17 @@ const AI_CHAT_ENDPOINT = "https://itlab-chat.esmirmahmic.workers.dev";
 let currentLang = "hr";
 const CHAT_CONTENT = {
   hr: {
-    welcome: "Pozdrav! Kako vam možemo pomoći? Pitajte o WordPress/TYPO3 održavanju, 24/7 monitoringu, EU Compliance (EAA/WCAG + GDPR) PDF izvješćima ili White-Label suradnji za agencije.",
+    welcome: "Pozdrav! Kako vam možemo pomoći? Pitajte o WordPress/TYPO3 održavanju, 24/7 monitoringu, tehničkim WCAG/security pre-check izvješćima i popravkama ili White-Label suradnji za agencije.",
     placeholder: "Upišite pitanje...",
     chips: [
-      { label: "EU Compliance PDF", q: "EU Compliance WCAG GDPR PDF" },
+      { label: "Tehnički Pre-Check PDF", q: "Tehnički Pre-Check WCAG Security PDF" },
       { label: "Za agencije (White-Label)", q: "White-Label suradnja za agencije" },
       { label: "WordPress & TYPO3", q: "Radite li WordPress i TYPO3?" },
       { label: "DPA & EU/CH/NO", q: "Imate li GDPR i švicarski DPA?" }
     ],
     replies: {
-      compliance: 'Naš EU Compliance Audit spaja <strong>EAA / WCAG 2.1 AA</strong> (Deque axe-core MPL-2.0), <strong>HTTP sigurnost (A+–F)</strong>, <strong>GDPR Pre-Consent</strong> provjeru i ISO 27001 SHA-256 trag u A4 PDF (EN/DE/HR). Pogledajte uzorak: <a href="samples/EU_Compliance_Audit_Sample_EN.pdf" target="_blank" rel="noopener noreferrer">PDF (EN)</a> · <a href="samples/EU_Compliance_Audit_Sample_DE.pdf" target="_blank" rel="noopener noreferrer">PDF (DE)</a>.',
-      agency: 'Za web agencije u EU, Švicarskoj i Norveškoj nudimo <strong>White-Label 24/7 monitoring, mjesečne SLA + EU Compliance A4 PDF-ove s vašim logom</strong> i remote WordPress/TYPO3 podršku u CET zoni. <a href="#contact">Javite nam se za 15-min demo</a>.',
+      compliance: 'Naš <strong>Tehnički Pre-Check &amp; Popravke</strong> spaja <strong>WCAG 2.1 AA</strong> tehničku provjeru (Deque axe-core MPL-2.0), <strong>HTTP sigurnost (A+–F)</strong>, <strong>Pre-Consent</strong> provjeru skripti i SHA-256 trag u A4 PDF (EN/DE/HR) — isključivo tehnička dijagnostika i konkretne popravke (bez tvrdnji o formalnoj certifikaciji). Pogledajte uzorak: <a href="samples/EU_Compliance_Audit_Sample_EN.pdf" target="_blank" rel="noopener noreferrer">PDF (EN)</a> · <a href="samples/EU_Compliance_Audit_Sample_DE.pdf" target="_blank" rel="noopener noreferrer">PDF (DE)</a>.',
+      agency: 'Za web agencije u EU, Švicarskoj i Norveškoj nudimo <strong>White-Label 24/7 monitoring, mjesečne SLA + tehničke Pre-Check A4 PDF-ove s vašim logom</strong> i remote WordPress/TYPO3 podršku u CET zoni. <a href="#contact">Javite nam se za 15-min demo</a>.',
       cms: 'Specijalizirani smo za <strong>WordPress</strong> i <strong>TYPO3 13 LTS</strong> — izradu novih višejezičnih stranica, sigurnosna ažuriranja, verifikaciju backupa i 24/7 nadzor bez zastoja.',
       dpa: 'Primarni serveri su u <strong>EU</strong>, a naš <a href="dpa.html">Ugovor o obradi podataka (DPA)</a> pokriva EU GDPR čl. 28, Norvešku (EEA), <strong>EU SCC 2021/914</strong> i <strong>švicarski nFADP (revDSG)</strong>. Ova stranica ne postavlja nijedan marketinški kolačić.',
       price: 'Nudimo fiksne mjesečne B2B pakete (održavanje, 24/7 monitoring ili White-Label izvještavanje za agencije) bez skrivenih ugovornih obveza. Pošaljite nam URL ili broj stranica putem <a href="#contact">kontakt forme</a> za točnu ponudu u roku od 24h.',
@@ -350,17 +350,17 @@ const CHAT_CONTENT = {
     }
   },
   en: {
-    welcome: "Hello! How can we help? Ask about WordPress/TYPO3 care, 24/7 monitoring, EU Compliance (EAA/WCAG + GDPR) A4 PDFs, or White-Label agency partnerships.",
+    welcome: "Hello! How can we help? Ask about WordPress/TYPO3 care, 24/7 monitoring, Technical Pre-Check (WCAG + Security) A4 PDFs & fixes, or White-Label agency partnerships.",
     placeholder: "Type your question...",
     chips: [
-      { label: "EU Compliance PDF", q: "EU Compliance WCAG GDPR PDF" },
+      { label: "Technical Pre-Check PDF", q: "Technical Pre-Check WCAG Security PDF" },
       { label: "White-Label Agencies", q: "White-Label agency partnership" },
       { label: "WordPress & TYPO3", q: "Do you support WordPress and TYPO3?" },
       { label: "DPA (EU / CH / NO)", q: "GDPR and Swiss nFADP DPA?" }
     ],
     replies: {
-      compliance: 'Our owner-authorized EU Compliance Audit combines <strong>EAA / WCAG 2.1 AA</strong> (Deque axe-core MPL-2.0), <strong>HTTP Security (A+–F)</strong>, <strong>GDPR Pre-Consent</strong> tracker checks, and ISO 27001 SHA-256 logs into an A4 PDF (EN/DE/HR). View samples: <a href="samples/EU_Compliance_Audit_Sample_EN.pdf" target="_blank" rel="noopener noreferrer">PDF (EN)</a> · <a href="samples/EU_Compliance_Audit_Sample_DE.pdf" target="_blank" rel="noopener noreferrer">PDF (DE)</a>.',
-      agency: 'For agencies across the EU, Switzerland, UK, and Norway, we provide <strong>White-Label 24/7 monitoring, monthly branded SLA + EU Compliance A4 PDFs</strong>, and CET-aligned WordPress/TYPO3 care. <a href="#contact">Request a 15-min intro</a>.',
+      compliance: 'Our owner-authorized <strong>Technical Pre-Check &amp; Remediation</strong> combines <strong>WCAG 2.1 AA</strong> checks (Deque axe-core MPL-2.0), <strong>HTTP Security (A+–F)</strong>, <strong>Pre-Consent</strong> tracker checks, and SHA-256 logs into an A4 PDF (EN/DE/HR) — strictly technical diagnostics and concrete fixes, not formal legal certification. View samples: <a href="samples/EU_Compliance_Audit_Sample_EN.pdf" target="_blank" rel="noopener noreferrer">PDF (EN)</a> · <a href="samples/EU_Compliance_Audit_Sample_DE.pdf" target="_blank" rel="noopener noreferrer">PDF (DE)</a>.',
+      agency: 'For agencies across the EU, Switzerland, UK, and Norway, we provide <strong>White-Label 24/7 monitoring, monthly branded SLA + Technical Pre-Check A4 PDFs</strong>, and CET-aligned WordPress/TYPO3 care. <a href="#contact">Request a 15-min intro</a>.',
       cms: 'We specialize in <strong>WordPress</strong> and <strong>TYPO3 13 LTS</strong> — clean multilingual builds, security patching, verified backups, and 24/7 availability monitoring.',
       dpa: 'Primary monitoring nodes run on <strong>EU infrastructure</strong>, and our <a href="dpa.html">Data Processing Agreement (DPA)</a> covers EU GDPR Art. 28, EEA (Norway), <strong>EU SCC 2021/914</strong>, and the <strong>Swiss nFADP Addendum</strong>. This site uses zero tracking cookies.',
       price: 'We offer fixed B2B monthly retainers for direct clients and white-label agency accounts with 14-day cancellation and zero lock-in. Share your site count via our <a href="#contact">contact form</a> for a quote within 24 hours.',
@@ -552,21 +552,21 @@ function matchChatReply(text, lang) {
       );
       note.textContent =
         lang === "en"
-          ? "This Audit ID and SHA-256 fingerprint match the published IT Monitoring Lab compliance report."
-          : "Ovaj Audit ID i SHA-256 otisak odgovaraju objavljenom IT Monitoring Lab compliance izvještaju.";
+          ? "This Report ID and SHA-256 fingerprint match the published IT Monitoring Lab technical pre-check report."
+          : "Ovaj Report ID i SHA-256 otisak odgovaraju objavljenom IT Monitoring Lab tehničkom pre-check izvještaju.";
     } else if (validId && validSha) {
       box.classList.add("is-private");
       title.textContent =
         lang === "en"
-          ? "Private Client Audit Reference"
+          ? "Private Client Technical Report Reference"
           : "Referenca privatnog klijentskog izvještaja";
       badge.textContent = lang === "en" ? "PRIVATE REGISTRY" : "PRIVATNI REGISTAR";
       addMeta("Audit ID", rawAudit.toUpperCase(), true);
       addMeta("SHA-256", rawSha, true);
       note.textContent =
         lang === "en"
-          ? "Client audit records are kept confidential in our internal ISO 27001 evidence ledger and are not publicly listed. To confirm authenticity for an auditor, email esmirmahmic@gmail.com with this Audit ID."
-          : "Klijentski izvještaji čuvaju se povjerljivo u našem internom ISO 27001 registru i nisu javno izlistani. Za revizorsku potvrdu autentičnosti pošaljite ovaj Audit ID na esmirmahmic@gmail.com.";
+          ? "Client technical report records are kept confidential in our internal SHA-256 verification ledger and are not publicly listed. To confirm report integrity, email esmirmahmic@gmail.com with this Report ID."
+          : "Klijentski izvještaji čuvaju se povjerljivo u našem internom SHA-256 registru i nisu javno izlistani. Za potvrdu autentičnosti izvještaja pošaljite ovaj ID na esmirmahmic@gmail.com.";
       const linkWrap = document.createElement("div");
       linkWrap.style.marginTop = "10px";
       const mailLink = document.createElement("a");

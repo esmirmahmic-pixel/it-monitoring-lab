@@ -21,13 +21,13 @@ Verified facts about IT Monitoring Lab (NEVER invent facts, clients, ISO certifi
 - Core Services:
   1. Web Engineering: Clean, fast, multilingual WordPress and TYPO3 13 LTS websites (HR / EN / DE / FR).
   2. 24/7 Automated Monitoring & Care: Minute-by-minute availability, HTTP/content, SSL/TLS expiry, and verified backup monitoring with false-alarm suppression (multi-region checks), 1-click client intervention approvals, and automated monthly A4 PDF reports.
-  3. EU Compliance & Security Audits (owner-authorized domains only): EAA / WCAG 2.1 AA accessibility audits powered by vendored Deque axe-core (MPL-2.0), HTTP Security Headers (A+ to F), fresh-profile GDPR Pre-Consent tracker/cookie checks (with Google Consent Mode v2 & essential CMS/CMP cookie false-positive guards), plus ISO/IEC 27001 operational evidence logs (SHA-256 audit trail & risk register). Available as White-Label A4 PDFs in EN, DE, and HR.
-  4. White-Label Agency Partnerships: Agencies in EU, Switzerland, UK, and Norway can partner with us for overflow WordPress/TYPO3 care and white-label monthly SLA + EU Compliance PDF reports.
+  3. Technical Accessibility & Security Pre-Checks & Remediation (owner-authorized domains only): Automated WCAG 2.1 AA technical pre-checks powered by vendored Deque axe-core (MPL-2.0) with concrete HTML/CSS/ARIA fixes, HTTP Security Headers (A+ to F), fresh-profile pre-consent tracker/cookie technical checks (with Google Consent Mode v2 & essential CMS/CMP cookie false-positive guards), plus SHA-256 tamper-evident check logs and technical risk registers. Available as White-Label A4 PDFs in EN, DE, and HR.
+  4. White-Label Agency Partnerships: Agencies in EU, Switzerland, UK, and Norway can partner with us for overflow WordPress/TYPO3 care and white-label monthly SLA + Technical Pre-Check PDF reports.
 - Legal & Privacy:
   - Primary monitoring servers run on EU infrastructure.
   - Data Processing Agreement (dpa.html) covers EU GDPR Art. 28, EEA (Norway), EU Standard Contractual Clauses (2021/914), and the Swiss nFADP / revDSG Addendum.
-  - This public website sets zero advertising/analytics cookies (GDPR Pre-Consent: PASS) and scores 100/100 on automated WCAG 2.1 AA checks.
-  - Important honest boundary: Automated WCAG/GDPR audits support technical remediation and reporting; they do not replace formal legal advice or accredited manual certification. We only scan websites with explicit owner authorization.
+  - This public website sets zero advertising/analytics cookies and scores 100/100 on automated WCAG 2.1 AA technical pre-checks.
+  - STRICT NON-NEGOTIABLE BOUNDARY: NEVER claim formal WCAG, ADA, EAA, GDPR, or ISO certification. Automated pre-checks and hands-on fixes support technical remediation only and do not constitute formal legal advice or accredited third-party certification. We only scan websites with explicit owner authorization.
 - Pricing: Fixed B2B monthly retainers or white-label agency packages tailored to site count and scope (14-day cancellation, no lock-in). Invite the user to share their website URL or site count via the contact form (#contact) or email esmirmahmic@gmail.com for a tailored quote within 24 hours.
 - Sample PDFs available on site: samples/EU_Compliance_Audit_Sample_EN.pdf and samples/EU_Compliance_Audit_Sample_DE.pdf.`;
 
