@@ -133,7 +133,7 @@ const I18N = {
     opt_4: "Tehnički Pre-Check & Popravke (WCAG + Security + Pre-Consent)",
     f_msg: "Kratak opis projekta *",
     f_submit: "Pošalji upit putem emaila",
-    f_note: "Otvara vaš email klijent s pripremljenom porukom (ili pišite direktno na esmirmahmic@gmail.com).",
+    f_note: "Otvara vaš email klijent s pripremljenom porukom (ili pišite direktno na esmir@itmonitoringlab.com).",
     ft_desc: "Web Engineering, TYPO3 / WordPress & 24/7 Monitoring",
     ft_terms: "Uvjeti korištenja (ToS)",
     ft_dpa: "Obrada podataka (DPA)",
@@ -278,7 +278,7 @@ const I18N = {
     opt_4: "Technical Pre-Check & Fixes (WCAG + Security + Pre-Consent)",
     f_msg: "Short project description *",
     f_submit: "Send inquiry via email",
-    f_note: "Opens your email client with a pre-filled inquiry (or email esmirmahmic@gmail.com directly).",
+    f_note: "Opens your email client with a pre-filled inquiry (or email esmir@itmonitoringlab.com directly).",
     ft_desc: "Web Engineering, TYPO3 / WordPress & 24/7 Monitoring",
     ft_terms: "Terms of Service (ToS)",
     ft_dpa: "Data Processing (DPA)",
@@ -320,7 +320,7 @@ if (form) {
     const msg = document.getElementById("cMsg").value.trim();
     const subject = encodeURIComponent(`[IT Monitoring Lab] Upit: ${service} — ${name}`);
     const body = encodeURIComponent(`Ime / Organizacija: ${name}\nEmail: ${email}\nUsluga: ${service}\n\nPoruka:\n${msg}`);
-    window.location.href = `mailto:esmirmahmic@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:esmir@itmonitoringlab.com?subject=${subject}&body=${body}`;
   });
 }
 
@@ -344,9 +344,9 @@ const CHAT_CONTENT = {
       cms: 'Specijalizirani smo za <strong>WordPress</strong> i <strong>TYPO3 13 LTS</strong> — izradu novih višejezičnih stranica, sigurnosna ažuriranja, verifikaciju backupa i 24/7 nadzor bez zastoja.',
       dpa: 'Primarni serveri su u <strong>EU</strong>, a naš <a href="dpa.html">Ugovor o obradi podataka (DPA)</a> pokriva EU GDPR čl. 28, Norvešku (EEA), <strong>EU SCC 2021/914</strong> i <strong>švicarski nFADP (revDSG)</strong>. Ova stranica ne postavlja nijedan marketinški kolačić.',
       price: 'Nudimo fiksne mjesečne B2B pakete (održavanje, 24/7 monitoring ili White-Label izvještavanje za agencije) bez skrivenih ugovornih obveza. Pošaljite nam URL ili broj stranica putem <a href="#contact">kontakt forme</a> za točnu ponudu u roku od 24h.',
-      founder: 'Osnivač i glavni tehnički inženjer <strong>IT Monitoring Lab-a</strong> je <strong>Esmir Mahmić</strong> (neovisni IT konzultant, Bosanska Krupa, BiH · CET vremenska zona). Radite izravno s inženjerom koji održava vaš sustav — bez posrednika i sporih call centara. Kontakt: <a href="mailto:esmirmahmic@gmail.com">esmirmahmic@gmail.com</a>.',
+      founder: 'Osnivač i glavni tehnički inženjer <strong>IT Monitoring Lab-a</strong> je <strong>Esmir Mahmić</strong> (neovisni IT konzultant, Bosanska Krupa, BiH · CET vremenska zona). Radite izravno s inženjerom koji održava vaš sustav — bez posrednika i sporih call centara. Kontakt: <a href="mailto:esmir@itmonitoringlab.com">esmir@itmonitoringlab.com</a>.',
       location: 'Radimo 100% na daljinu u <strong>CET vremenskoj zoni</strong> (isto radno vrijeme kao Zagreb, Oslo, Zürich, Ženeva i Berlin), dok se primarni monitoring serveri nalaze u <strong>Europskoj uniji</strong>.',
-      fallback: 'Hvala na pitanju! Za konkretan prijedlog, demo ili besplatnu konzultaciju javite nam se putem <a href="#contact">kontakt forme</a> ili izravno na <a href="mailto:esmirmahmic@gmail.com">esmirmahmic@gmail.com</a> (odgovaramo unutar 24h).'
+      fallback: 'Hvala na pitanju! Za konkretan prijedlog, demo ili besplatnu konzultaciju javite nam se putem <a href="#contact">kontakt forme</a> ili izravno na <a href="mailto:esmir@itmonitoringlab.com">esmir@itmonitoringlab.com</a> (odgovaramo unutar 24h).'
     }
   },
   en: {
@@ -364,9 +364,9 @@ const CHAT_CONTENT = {
       cms: 'We specialize in <strong>WordPress</strong> and <strong>TYPO3 13 LTS</strong> — clean multilingual builds, security patching, verified backups, and 24/7 availability monitoring.',
       dpa: 'Primary monitoring nodes run on <strong>EU infrastructure</strong>, and our <a href="dpa.html">Data Processing Agreement (DPA)</a> covers EU GDPR Art. 28, EEA (Norway), <strong>EU SCC 2021/914</strong>, and the <strong>Swiss nFADP Addendum</strong>. This site uses zero tracking cookies.',
       price: 'We offer fixed B2B monthly retainers for direct clients and white-label agency accounts with 14-day cancellation and zero lock-in. Share your site count via our <a href="#contact">contact form</a> for a quote within 24 hours.',
-      founder: '<strong>IT Monitoring Lab</strong> is founded and led by <strong>Esmir Mahmić</strong> (Independent IT Consultant, CET timezone). You work directly with the engineer responsible for your websites and monitoring — no middlemen. Direct email: <a href="mailto:esmirmahmic@gmail.com">esmirmahmic@gmail.com</a>.',
+      founder: '<strong>IT Monitoring Lab</strong> is founded and led by <strong>Esmir Mahmić</strong> (Independent IT Consultant, CET timezone). You work directly with the engineer responsible for your websites and monitoring — no middlemen. Direct email: <a href="mailto:esmir@itmonitoringlab.com">esmir@itmonitoringlab.com</a>.',
       location: 'We operate 100% remotely in the <strong>CET timezone</strong> (aligned with Oslo, Zurich, Geneva, Berlin, and Zagreb), with primary monitoring servers hosted inside the <strong>European Union</strong>.',
-      fallback: 'Thanks for reaching out! For a tailored quote or 15-minute live walkthrough, use our <a href="#contact">contact form</a> or email <a href="mailto:esmirmahmic@gmail.com">esmirmahmic@gmail.com</a> directly.'
+      fallback: 'Thanks for reaching out! For a tailored quote or 15-minute live walkthrough, use our <a href="#contact">contact form</a> or email <a href="mailto:esmir@itmonitoringlab.com">esmir@itmonitoringlab.com</a> directly.'
     }
   }
 };
@@ -565,14 +565,14 @@ function matchChatReply(text, lang) {
       addMeta("SHA-256", rawSha, true);
       note.textContent =
         lang === "en"
-          ? "Client technical report records are kept confidential in our internal SHA-256 verification ledger and are not publicly listed. To confirm report integrity, email esmirmahmic@gmail.com with this Report ID."
-          : "Klijentski izvještaji čuvaju se povjerljivo u našem internom SHA-256 registru i nisu javno izlistani. Za potvrdu autentičnosti izvještaja pošaljite ovaj ID na esmirmahmic@gmail.com.";
+          ? "Client technical report records are kept confidential in our internal SHA-256 verification ledger and are not publicly listed. To confirm report integrity, email esmir@itmonitoringlab.com with this Report ID."
+          : "Klijentski izvještaji čuvaju se povjerljivo u našem internom SHA-256 registru i nisu javno izlistani. Za potvrdu autentičnosti izvještaja pošaljite ovaj ID na esmir@itmonitoringlab.com.";
       const linkWrap = document.createElement("div");
       linkWrap.style.marginTop = "10px";
       const mailLink = document.createElement("a");
       mailLink.className = "btn btn-outline";
       mailLink.href =
-        "mailto:esmirmahmic@gmail.com?subject=" +
+        "mailto:esmir@itmonitoringlab.com?subject=" +
         encodeURIComponent("Verify Audit Report " + rawAudit.toUpperCase()) +
         "&body=" +
         encodeURIComponent(
